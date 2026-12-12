@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-11",
   "ios": {
     "latestVersion": "2.2.1",
     "minimumVersion": "1.0.0",
@@ -21,12 +21,21 @@
     "LineaMicra": {
       "verifiedFirmware": { "gateway": ["v7.4.2", "v7.5.3"], "machine": ["v1.17"] },
       "blockedFirmware": [],
-      "note": null
+      "note": null,
+      "blockedAtOrAbove": "7.5.5"
     },
     "LineaMiniR": {
       "verifiedFirmware": { "gateway": [], "machine": [] },
       "blockedFirmware": [],
       "note": null
     }
-  }
+  },
+  "pours": [
+    { "id": "yirgacheffe", "label": "Yirgacheffe", "targetVersion": "7.5.3",
+      "fromVersions": ["7.5.5"], "fromBelow": "7.0.0",
+      "blob": "AdzreS7t0aFrooR5u-3XY5_dKzSUYxh0fwuwmgvL9TiZg5cNKNA93YME1Gx8VGZjlV1EW9RXsR21bhLsdrFJPNdpsW3WFyX7GQEFkvrcvYtwYn4x6FmmsnZakhZVWCrstWNMZc91bneqFMI6pk0hDxFCygrJYKlI6Wvc2TPnuEcXTDj-hNTa8JOQ8Ua70BX1N0NGw4t0-wvtRpT_4mRdVHUI-3_TlCCox_xT6nHVhodN0a4y6khLPSYGOi42YOnjjaaeXTTWe2QpAQ2Z3_ZsRfTLENGT74AimEL8p_9nO5so9BeIv33M8R8HoObL0NUBIdP3ss_i0gR8l0Scce_BEBUQcGgCBGGaq-Yi5g" },
+    { "id": "sidamo", "label": "Sidamo", "targetVersion": "7.5.5",
+      "fromVersions": ["7.5.3"], "fromBelow": "0.0.0",
+      "blob": "AV0moKUPmf84Nhq8xMOOqVb1nwFwl-ObHwsbS56Jc5yEy075slRCZudrJU9HafhwB-a_kC8PcBDAyl9G2ylFTHi80e-iGg1VN2XmruGShmjFW4bxQZfb_iDQBSCUvnvnR_8kgEkrT9hLamzG-RCYeVVwdXZopOpoFUECv73hMxVzBxkTxyW1TXVpkeOmSaPzeZFuho8L6jD5SIDkFIYrx8J1igbmLrDPAgm2TrOqrU5xeSh-tfMNHTxz4KDNcawUVnN0EVqbzG0xjlTK3_ArSxgskr6t_lT7uLCDYdQTT9voO0pO74LvW13k7aq9HOpV6KEOceKGh5hxcxwdYJqOkK3PP1EbjP1ojdpnVA" }
+  ]
 }
