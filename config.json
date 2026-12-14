@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "ios": {
-    "latestVersion": "2.2.1",
+    "latestVersion": "2.3.0",
     "minimumVersion": "1.0.0",
     "updateMessage": null
   },
@@ -16,7 +16,7 @@
     "stoppingMessage": null,
     "cloudEnabled": true,
     "cloudMessage": null,
-    "cellarEnabled": false
+    "cellarEnabled": true
   },
   "machines": {
     "LineaMicra": {
