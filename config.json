@@ -16,7 +16,7 @@
     "stoppingMessage": null,
     "cloudEnabled": true,
     "cloudMessage": null,
-    "cellarEnabled": true
+    "cellarEnabled": false
   },
   "machines": {
     "LineaMicra": {
