@@ -38,8 +38,8 @@ ssh -i "$TENCENT_KEY" "$TENCENT_HOST" "sudo mv /tmp/config.json ${TENCENT_DIR}/c
 
 # 3. Verify both hosts serve the same updatedAt.
 echo "--- verify ---"
-GH=$(curl -fsS --compressed "https://genexk.github.io/shotcaller-config/config.json" | grep -o '"updatedAt":"[^"]*"' || echo "github: unreachable")
-TC=$(curl -fsS --compressed "https://shotcallerespresso.com/config.json" | grep -o '"updatedAt":"[^"]*"' || echo "tencent: unreachable")
+GH=$(curl -fsS "https://genexk.github.io/shotcaller-config/config.json" | grep -o '"updatedAt":"[^"]*"' || echo "github: unreachable")
+TC=$(curl -fsS "https://shotcallerespresso.com/config.json" | grep -o '"updatedAt":"[^"]*"' || echo "tencent: unreachable")
 echo "github.io : $GH"
 echo "tencent   : $TC"
 [[ "$GH" == "$TC" ]] && echo "OK — both hosts in sync" || echo "WARN — hosts differ (CDN cache may lag; re-check in a minute)"
