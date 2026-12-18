@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "ios": {
     "latestVersion": "2.3.0",
     "minimumVersion": "1.0.0",
@@ -34,6 +34,6 @@
   "pours": [
     { "id": "yirgacheffe", "label": "Yirgacheffe", "targetVersion": "7.5.3",
       "fromVersions": ["7.5.5"], "fromBelow": "7.0.0",
-      "blob": "AdzreS7t0aFrooR5u-3XY5_dKzSUYxh0fwuwmgvL9TiZg5cNKNA93YME1Gx8VGZjlV1EW9RXsR21bhLsdrFJPNdpsW3WFyX7GQEFkvrcvYtwYn4x6FmmsnZakhZVWCrstWNMZc91bneqFMI6pk0hDxFCygrJYKlI6Wvc2TPnuEcXTDj-hNTa8JOQ8Ua70BX1N0NGw4t0-wvtRpT_4mRdVHUI-3_TlCCox_xT6nHVhodN0a4y6khLPSYGOi42YOnjjaaeXTTWe2QpAQ2Z3_ZsRfTLENGT74AimEL8p_9nO5so9BeIv33M8R8HoObL0NUBIdP3ss_i0gR8l0Scce_BEBUQcGgCBGGaq-Yi5g" }
+      "blob": "Adq8gsnxjGfPXaY8VeX5IslmEjUugLEFYZJ2ANRv-6jI2p3Lez2orVSO5F4d79zBnYBjOFGS76LDWl6Ek8uhZOFo1x2qC2AFlypkqeoaL4bFMqJ47hS3VgzjfvTipgA9guUsTZaPYQJBVy8X6karg0F6YXbJmhBFdPYKP5emdZPfETPWvXt_NWqt5QQ9S73SMEMVaX3zE08VnKCro551oZv6oV0AG9y2aZOFCjcCjSuKFVUE-4NRqpLfYbnPsxjdlXTvmODKIvnba8OQxRw_0CCE3_ogp5je9MCqB-k2oc7Q6g1UMMwoi85zdFW-4S7jVp5h_MbjqQogx0Nw6SKMKDmqcLTlATvgAoiSvlHL4ueN60nJsz1g05Uj-D7QzX16W51B5yjGju84KSyemqexp49QuhzNQM2avXMUEG4rEClqv8-7-OK5ZKjfRZ9wTV4AfJ4" }
   ]
 }
